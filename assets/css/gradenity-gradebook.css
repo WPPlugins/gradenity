@@ -1,0 +1,407 @@
+/**
+ * Gradenity Gradebook, Kréta ABC Dictation & Insights Heatmap Styles
+ * Strictly scoped to .gd-gradebook inside .gradenity-admin-shell.
+ */
+
+.gd-gradebook .gd-gb-kpis {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 16px;
+	margin-bottom: 20px;
+}
+
+.gd-gradebook .gd-gb-kpi {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 18px 20px;
+}
+
+.gd-gradebook .gd-gb-kpi strong {
+	font-family: var(--gd-font-heading);
+	font-size: 28px;
+	line-height: 1.1;
+	color: var(--gd-deep-lake);
+}
+
+/* Controls & Class Tabs */
+.gd-gradebook .gd-gb-controls-card {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	margin-bottom: 20px;
+	padding: 18px 22px;
+}
+
+.gd-gradebook .gd-gb-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.gd-gradebook .gd-gb-tab {
+	padding: 8px 14px;
+	border-radius: 999px;
+	border: 1px solid var(--gd-border);
+	background-color: var(--gd-cream);
+	color: var(--gd-ink);
+	font-family: var(--gd-font-body);
+	font-size: 13px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: var(--gd-transition);
+}
+
+.gd-gradebook .gd-gb-tab:hover {
+	border-color: var(--gd-pine);
+}
+
+.gd-gradebook .gd-gb-tab--active {
+	background-color: var(--gd-pine);
+	border-color: var(--gd-pine);
+	color: var(--gd-surface-white);
+}
+
+.gd-gradebook .gd-gb-toolbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 12px;
+}
+
+.gd-gradebook .gd-gb-mode-switch {
+	display: flex;
+	gap: 8px;
+}
+
+.gd-gradebook .gd-gb-search-wrap {
+	min-width: 240px;
+	max-width: 320px;
+	flex: 1 1 240px;
+}
+
+/* Table View */
+.gd-gradebook .gd-gb-panel {
+	margin-bottom: 22px;
+}
+
+.gd-gradebook .gd-gb-table-wrap {
+	overflow-x: auto;
+}
+
+.gd-gradebook .gd-gb-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 14px;
+}
+
+.gd-gradebook .gd-gb-table th {
+	text-align: left;
+	padding: 10px 12px;
+	border-bottom: 1px solid var(--gd-border);
+	color: var(--gd-ink-muted);
+	font-size: 12px;
+	font-weight: 500;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	white-space: nowrap;
+}
+
+.gd-gradebook .gd-gb-table td {
+	padding: 12px;
+	border-bottom: 1px solid var(--gd-sand);
+	vertical-align: middle;
+}
+
+.gd-gradebook .gd-gb-table tbody tr:hover {
+	background-color: var(--gd-cream);
+}
+
+.gd-gradebook .gd-gb-grade-pill {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 34px;
+	padding: 4px 10px;
+	border-radius: 10px;
+	background-color: var(--gd-correct-bg);
+	color: var(--gd-deep-lake);
+	font-family: var(--gd-font-heading);
+	font-size: 17px;
+	font-weight: 600;
+}
+
+.gd-gradebook .gd-gb-actions-cell {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	white-space: nowrap;
+}
+
+/* Kréta Dictation View */
+.gd-gradebook .gd-gb-kreta-layout {
+	display: grid;
+	grid-template-columns: 300px minmax(0, 1fr);
+	gap: 20px;
+	margin-bottom: 22px;
+	align-items: start;
+}
+
+.gd-gradebook .gd-kreta-roster-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 14px;
+}
+
+.gd-gradebook .gd-kreta-roster-head h2 {
+	margin: 0;
+	font-size: 18px;
+}
+
+.gd-gradebook .gd-kreta-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	max-height: 460px;
+	overflow-y: auto;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.gd-gradebook .gd-kreta-item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	padding: 10px 12px;
+	border-radius: var(--gd-radius-sm);
+	border: 1px solid var(--gd-border);
+	background-color: var(--gd-cream);
+	cursor: pointer;
+	font-size: 13px;
+	transition: var(--gd-transition);
+}
+
+.gd-gradebook .gd-kreta-item:hover {
+	border-color: var(--gd-pine);
+}
+
+.gd-gradebook .gd-kreta-item--active {
+	border-color: var(--gd-pine);
+	background-color: var(--gd-correct-bg);
+	font-weight: 600;
+}
+
+.gd-gradebook .gd-kreta-item--done {
+	opacity: 0.72;
+}
+
+.gd-gradebook .gd-kreta-stage {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.gd-gradebook .gd-kreta-active-card {
+	padding: 28px;
+	border-radius: var(--gd-radius-md);
+	background-color: var(--gd-cream);
+	border: 1px solid var(--gd-border);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+.gd-gradebook .gd-kreta-student-name {
+	font-family: var(--gd-font-heading);
+	font-size: 34px;
+	line-height: 1.15;
+	color: var(--gd-ink);
+	margin: 6px 0;
+}
+
+.gd-gradebook .gd-kreta-grade-box {
+	min-width: 148px;
+	padding: 18px 24px;
+	border-radius: var(--gd-radius-md);
+	background-color: var(--gd-deep-lake);
+	color: var(--gd-gold-soft);
+	text-align: center;
+}
+
+.gd-gradebook .gd-kreta-grade-big {
+	display: block;
+	font-family: var(--gd-font-heading);
+	font-size: 48px;
+	line-height: 1;
+	color: var(--gd-gold-sand);
+}
+
+.gd-gradebook .gd-kreta-grade-sub {
+	display: block;
+	margin-top: 6px;
+	font-size: 13px;
+}
+
+.gd-gradebook .gd-kreta-nav-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.gd-gradebook .gd-kreta-shortcuts {
+	margin: 0;
+	font-size: 12px;
+}
+
+/* Gradenity Insights Heatmap */
+.gd-gradebook .gd-heatmap-list {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.gd-gradebook .gd-heatmap-row {
+	padding: 14px 16px;
+	border-radius: var(--gd-radius-sm);
+	background-color: var(--gd-cream);
+	border: 1px solid var(--gd-border);
+}
+
+.gd-gradebook .gd-heatmap-meta {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 8px;
+}
+
+.gd-gradebook .gd-heatmap-qnum {
+	color: var(--gd-deep-lake);
+	margin-right: 8px;
+}
+
+.gd-gradebook .gd-heatmap-bar {
+	display: flex;
+	height: 12px;
+	width: 100%;
+	border-radius: 999px;
+	overflow: hidden;
+	background-color: var(--gd-sand);
+	margin-bottom: 6px;
+}
+
+.gd-gradebook .gd-hm-seg--correct {
+	background-color: var(--gd-pine);
+}
+
+.gd-gradebook .gd-hm-seg--partial {
+	background-color: var(--gd-gold-sand);
+}
+
+.gd-gradebook .gd-hm-seg--alert {
+	background-color: var(--gd-calm-alert-text);
+}
+
+.gd-gradebook .gd-heatmap-counts {
+	font-size: 12px;
+}
+
+/* Override Modal */
+.gd-gradebook .gd-modal-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	background-color: rgba(20, 63, 53, 0.45);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px;
+}
+
+.gd-gradebook .gd-modal-backdrop[hidden] {
+	display: none;
+}
+
+.gd-gradebook .gd-modal-panel {
+	width: 100%;
+	max-width: 720px;
+	max-height: 88vh;
+	overflow-y: auto;
+	background-color: var(--gd-surface-white);
+}
+
+.gd-gradebook .gd-modal-head {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 14px;
+	margin-bottom: 18px;
+	padding-bottom: 14px;
+	border-bottom: 1px solid var(--gd-border);
+}
+
+.gd-gradebook .gd-override-answers-list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	margin-bottom: 18px;
+}
+
+.gd-gradebook .gd-override-item {
+	padding: 14px 16px;
+	border-radius: var(--gd-radius-sm);
+	background-color: var(--gd-cream);
+	border: 1px solid var(--gd-border);
+}
+
+.gd-gradebook .gd-override-item-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	margin-bottom: 8px;
+}
+
+.gd-gradebook .gd-override-pts-box {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 13px;
+}
+
+.gd-gradebook .gd-override-pts-input {
+	width: 76px;
+	padding: 6px 8px;
+}
+
+.gd-gradebook .gd-override-comment-field {
+	margin-bottom: 18px;
+}
+
+.gd-gradebook .gd-modal-foot {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 12px;
+	padding-top: 14px;
+	border-top: 1px solid var(--gd-border);
+}
+
+@media screen and (max-width: 960px) {
+	.gd-gradebook .gd-gb-kpis {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.gd-gradebook .gd-gb-kreta-layout {
+		grid-template-columns: 1fr;
+	}
+}

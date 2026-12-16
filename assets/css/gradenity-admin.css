@@ -1,0 +1,910 @@
+/**
+ * Gradenity Teacher Workspace & Builder Styles
+ * Strictly scoped to .gradenity-admin-shell to avoid affecting wp-admin screens.
+ */
+
+.gradenity-admin-shell {
+	margin: 16px 20px 40px 0;
+	padding: 28px;
+	border-radius: var(--gd-radius-lg);
+	min-height: calc(100vh - 96px);
+}
+
+/* Topbar */
+.gradenity-admin-shell .gd-topbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 16px;
+	padding-bottom: 22px;
+	margin-bottom: 24px;
+	border-bottom: 1px solid var(--gd-border);
+}
+
+.gradenity-admin-shell .gd-brand {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+}
+
+.gradenity-admin-shell .gd-brand-seal {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	border-radius: 14px;
+	background-color: var(--gd-deep-lake);
+	color: var(--gd-gold-sand);
+	font-family: var(--gd-font-heading);
+	font-size: 24px;
+	font-weight: 600;
+	flex-shrink: 0;
+}
+
+.gradenity-admin-shell .gd-brand-title {
+	margin: 0;
+	font-size: 26px;
+	line-height: 1.15;
+}
+
+.gradenity-admin-shell .gd-brand-tagline {
+	margin: 2px 0 0;
+	font-size: 13px;
+}
+
+.gradenity-admin-shell .gd-topbar-actions {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+/* Notices */
+.gradenity-admin-shell .gd-flash {
+	margin-bottom: 20px;
+}
+
+/* Dashboard Empty State & Cards */
+.gradenity-admin-shell .gd-empty-state {
+	max-width: 600px;
+	margin: 48px auto;
+	text-align: center;
+}
+
+.gradenity-admin-shell .gd-empty-state p {
+	margin: 0 auto 24px;
+	max-width: 460px;
+}
+
+.gradenity-admin-shell .gd-worksheet-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+	gap: 20px;
+}
+
+.gradenity-admin-shell .gd-ws-card {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.gradenity-admin-shell .gd-ws-card-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+}
+
+.gradenity-admin-shell .gd-pin-pill {
+	display: inline-flex;
+	align-items: center;
+	padding: 4px 10px;
+	border-radius: 8px;
+	background-color: var(--gd-sand);
+	color: var(--gd-deep-lake);
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+}
+
+.gradenity-admin-shell .gd-ws-title {
+	margin: 0;
+	font-size: 20px;
+}
+
+.gradenity-admin-shell .gd-ws-title a {
+	color: var(--gd-ink);
+	text-decoration: none;
+}
+
+.gradenity-admin-shell .gd-ws-title a:hover {
+	color: var(--gd-pine);
+}
+
+.gradenity-admin-shell .gd-ws-meta {
+	margin: 0;
+	font-size: 13px;
+}
+
+.gradenity-admin-shell .gd-ws-share-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 14px;
+	padding: 12px 14px;
+	border-radius: var(--gd-radius-sm);
+	background-color: var(--gd-cream);
+}
+
+.gradenity-admin-shell .gd-ws-stats {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-size: 13px;
+}
+
+.gradenity-admin-shell .gd-ws-qr-thumb {
+	flex-shrink: 0;
+	line-height: 0;
+	border-radius: 10px;
+	overflow: hidden;
+	border: 1px solid var(--gd-border);
+	background-color: var(--gd-surface-white);
+}
+
+.gradenity-admin-shell .gd-ws-actions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	margin-top: auto;
+	padding-top: 6px;
+}
+
+.gradenity-admin-shell .gd-inline-form {
+	margin: 0;
+}
+
+/* Builder Layout */
+.gradenity-admin-shell .gd-builder-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 340px;
+	gap: 24px;
+	align-items: start;
+}
+
+.gradenity-admin-shell .gd-builder-main,
+.gradenity-admin-shell .gd-builder-sidebar {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.gradenity-admin-shell .gd-builder-section h2 {
+	font-size: 20px;
+	margin-bottom: 14px;
+}
+
+.gradenity-admin-shell .gd-section-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-bottom: 18px;
+}
+
+.gradenity-admin-shell .gd-section-header h2 {
+	margin-bottom: 4px;
+}
+
+.gradenity-admin-shell .gd-section-sub {
+	margin: 0;
+	font-size: 13px;
+}
+
+.gradenity-admin-shell .gd-score-pill {
+	display: inline-flex;
+	align-items: baseline;
+	gap: 6px;
+	padding: 8px 14px;
+	border-radius: 999px;
+	background-color: var(--gd-correct-bg);
+	color: var(--gd-correct-text);
+	font-size: 13px;
+}
+
+.gradenity-admin-shell .gd-score-pill strong {
+	font-size: 16px;
+}
+
+/* Form Fields */
+.gradenity-admin-shell .gd-field {
+	margin-bottom: 14px;
+}
+
+.gradenity-admin-shell .gd-field:last-child {
+	margin-bottom: 0;
+}
+
+.gradenity-admin-shell .gd-field-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 14px;
+}
+
+.gradenity-admin-shell .gd-label {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 13px;
+	font-weight: 500;
+	color: var(--gd-ink);
+}
+
+.gradenity-admin-shell .gd-checkbox-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-top: 10px;
+	font-size: 13px;
+	cursor: pointer;
+}
+
+.gradenity-admin-shell .gd-mono {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-weight: 600;
+}
+
+/* Question Cards */
+.gradenity-admin-shell .gd-question-list {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	margin-bottom: 20px;
+}
+
+.gradenity-admin-shell .gd-empty-q-box {
+	padding: 28px 20px;
+	text-align: center;
+	border: 1px dashed var(--gd-border);
+	border-radius: var(--gd-radius-md);
+	background-color: var(--gd-cream);
+	color: var(--gd-ink-muted);
+	font-size: 14px;
+}
+
+.gradenity-admin-shell .gd-q-card {
+	padding: 20px;
+	border-radius: var(--gd-radius-md);
+	border: 1px solid var(--gd-border);
+	background-color: var(--gd-cream);
+}
+
+.gradenity-admin-shell .gd-q-card-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-bottom: 14px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid var(--gd-border);
+}
+
+.gradenity-admin-shell .gd-q-title-group {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.gradenity-admin-shell .gd-q-num {
+	font-family: var(--gd-font-heading);
+	font-size: 17px;
+	font-weight: 600;
+	color: var(--gd-deep-lake);
+}
+
+.gradenity-admin-shell .gd-q-controls {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.gradenity-admin-shell .gd-points-wrap {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 13px;
+}
+
+.gradenity-admin-shell .gd-points-input {
+	width: 72px;
+	padding: 6px 10px;
+}
+
+.gradenity-admin-shell .gd-btn-sm {
+	padding: 6px 10px;
+	font-size: 12px;
+	border-radius: 9px;
+}
+
+.gradenity-admin-shell .gd-option-row,
+.gradenity-admin-shell .gd-pair-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.gradenity-admin-shell .gd-correct-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	font-size: 12px;
+	white-space: nowrap;
+	color: var(--gd-pine);
+	font-weight: 500;
+}
+
+.gradenity-admin-shell .gd-tf-group {
+	display: flex;
+	gap: 16px;
+	padding: 8px 0;
+}
+
+.gradenity-admin-shell .gd-tf-option {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 14px;
+	border-radius: var(--gd-radius-sm);
+	border: 1px solid var(--gd-border);
+	background-color: var(--gd-surface-white);
+	font-size: 14px;
+	cursor: pointer;
+}
+
+.gradenity-admin-shell .gd-blanks-preview {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin-top: 8px;
+	font-size: 12px;
+	color: var(--gd-ink-muted);
+}
+
+.gradenity-admin-shell .gd-add-q-panel {
+	padding-top: 16px;
+	border-top: 1px solid var(--gd-border);
+}
+
+.gradenity-admin-shell .gd-add-q-bar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+/* Grading Scale Table */
+.gradenity-admin-shell .gd-scale-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 8px;
+}
+
+.gradenity-admin-shell .gd-scale-table th {
+	text-align: left;
+	font-size: 12px;
+	font-weight: 500;
+	color: var(--gd-ink-muted);
+	padding: 6px 4px;
+	border-bottom: 1px solid var(--gd-border);
+}
+
+.gradenity-admin-shell .gd-scale-table td {
+	padding: 6px 4px;
+}
+
+.gradenity-admin-shell .gd-scale-table .gd-input {
+	padding: 6px 8px;
+	font-size: 13px;
+}
+
+/* Share QR & Copy */
+.gradenity-admin-shell .gd-copy-row {
+	display: flex;
+	gap: 8px;
+}
+
+.gradenity-admin-shell .gd-share-qr-box {
+	margin-top: 16px;
+	padding: 16px;
+	text-align: center;
+	border-radius: var(--gd-radius-md);
+	background-color: var(--gd-surface-white);
+	border: 1px solid var(--gd-border);
+}
+
+.gradenity-admin-shell .gd-share-qr-box svg {
+	display: block;
+	margin: 0 auto 10px;
+	max-width: 100%;
+	height: auto;
+}
+
+.gradenity-admin-shell .gd-qr-caption {
+	margin: 0;
+	font-size: 12px;
+}
+
+@media screen and (max-width: 960px) {
+	.gradenity-admin-shell {
+		margin-right: 10px;
+		padding: 18px;
+	}
+
+	.gradenity-admin-shell .gd-builder-layout {
+		grid-template-columns: 1fr;
+	}
+
+	.gradenity-admin-shell .gd-field-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Topbar Section Tabs */
+.gradenity-admin-shell .gd-shell-nav {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin-left: 14px;
+	padding-left: 16px;
+	border-left: 1px solid var(--gd-border);
+}
+
+.gradenity-admin-shell .gd-nav-tab {
+	padding: 8px 14px;
+	border-radius: var(--gd-radius-sm);
+	color: var(--gd-ink-muted);
+	font-size: 14px;
+	font-weight: 500;
+	text-decoration: none;
+	border: 1px solid transparent;
+	transition: var(--gd-transition);
+}
+
+.gradenity-admin-shell .gd-nav-tab:hover {
+	color: var(--gd-ink);
+	background-color: var(--gd-sand);
+}
+
+.gradenity-admin-shell .gd-nav-tab--active {
+	color: var(--gd-deep-lake);
+	background-color: var(--gd-surface-white);
+	border-color: var(--gd-border);
+	font-weight: 600;
+}
+
+.gradenity-admin-shell .gd-topbar .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	line-height: 16px;
+}
+
+/* Help & Documentation View */
+.gradenity-admin-shell .gd-help-intro {
+	margin-bottom: 22px;
+}
+
+.gradenity-admin-shell .gd-help-intro h2 {
+	font-size: 24px;
+	margin-bottom: 6px;
+}
+
+.gradenity-admin-shell .gd-help-intro p {
+	margin: 0;
+}
+
+.gradenity-admin-shell .gd-help-steps-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 16px;
+	margin-bottom: 22px;
+}
+
+.gradenity-admin-shell .gd-help-step-card {
+	border-top: 4px solid var(--gd-pine);
+	padding: 20px;
+}
+
+.gradenity-admin-shell .gd-help-step-card--1 h3 {
+	color: var(--gd-deep-lake);
+}
+
+.gradenity-admin-shell .gd-help-step-card--2 {
+	border-top-color: var(--gd-pine);
+}
+
+.gradenity-admin-shell .gd-help-step-card--2 h3 {
+	color: var(--gd-pine);
+}
+
+.gradenity-admin-shell .gd-help-step-card--3 {
+	border-top-color: #2A7B6F;
+}
+
+.gradenity-admin-shell .gd-help-step-card--3 h3 {
+	color: #2A7B6F;
+}
+
+.gradenity-admin-shell .gd-help-step-card--4 {
+	border-top-color: var(--gd-gold-sand);
+}
+
+.gradenity-admin-shell .gd-help-step-card--4 h3 {
+	color: #946816;
+}
+
+.gradenity-admin-shell .gd-help-step-card h3 {
+	font-size: 16px;
+	margin: 0 0 8px;
+}
+
+.gradenity-admin-shell .gd-help-step-card p {
+	margin: 0;
+	font-size: 13px;
+}
+
+.gradenity-admin-shell .gd-help-section {
+	margin-bottom: 22px;
+}
+
+.gradenity-admin-shell .gd-help-section h2 {
+	font-size: 20px;
+	padding-bottom: 12px;
+	margin-bottom: 14px;
+	border-bottom: 1px solid var(--gd-border);
+}
+
+.gradenity-admin-shell .gd-help-ref-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 12px;
+	font-size: 14px;
+}
+
+.gradenity-admin-shell .gd-help-ref-table th {
+	text-align: left;
+	padding: 10px 12px;
+	background-color: var(--gd-cream);
+	border-bottom: 1px solid var(--gd-border);
+	color: var(--gd-ink-muted);
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.gradenity-admin-shell .gd-help-ref-table td {
+	padding: 14px 12px;
+	border-bottom: 1px solid var(--gd-sand);
+	vertical-align: top;
+}
+
+.gradenity-admin-shell .gd-code-pill {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 8px;
+	background-color: var(--gd-sand);
+	color: var(--gd-deep-lake);
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.gradenity-admin-shell .gd-faq-list {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.gradenity-admin-shell .gd-faq-item {
+	padding-bottom: 16px;
+	border-bottom: 1px solid var(--gd-sand);
+}
+
+.gradenity-admin-shell .gd-faq-item:last-child {
+	padding-bottom: 0;
+	border-bottom: none;
+}
+
+.gradenity-admin-shell .gd-faq-item h3 {
+	font-size: 16px;
+	color: var(--gd-pine);
+	margin: 0 0 6px;
+}
+
+.gradenity-admin-shell .gd-faq-item p {
+	margin: 0;
+	font-size: 14px;
+}
+
+/* Support Notice Bar */
+.gradenity-admin-shell .gd-support-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 16px;
+	padding: 18px 22px;
+	margin-bottom: 24px;
+	border-radius: var(--gd-radius-md);
+	background-color: var(--gd-surface-white);
+	border: 1px solid var(--gd-border);
+	border-left: 4px solid var(--gd-pine);
+}
+
+.gradenity-admin-shell .gd-support-bar strong {
+	display: block;
+	font-size: 15px;
+	color: var(--gd-deep-lake);
+	margin-bottom: 2px;
+}
+
+.gradenity-admin-shell .gd-support-bar p {
+	margin: 0;
+	font-size: 13px;
+}
+
+.gradenity-admin-shell .gd-support-bar .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	line-height: 16px;
+}
+
+/* Bottom Pro Edition Callout Banner (Gradenity Deep Lake + Pine palette) */
+.gradenity-admin-shell .gd-pro-banner {
+	display: grid;
+	grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+	gap: 28px;
+	align-items: center;
+	padding: 32px;
+	border-radius: var(--gd-radius-lg);
+	background: linear-gradient(135deg, #143F35 0%, #1F6B5A 100%);
+	color: var(--gd-surface-white);
+	box-shadow: var(--gd-shadow-soft);
+}
+
+.gradenity-admin-shell .gd-pro-banner-eyebrow {
+	display: inline-block;
+	padding: 4px 12px;
+	border-radius: 999px;
+	background-color: var(--gd-gold-sand);
+	color: var(--gd-deep-lake);
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	margin-bottom: 12px;
+}
+
+.gradenity-admin-shell .gd-pro-banner h2 {
+	color: var(--gd-surface-white);
+	font-size: 26px;
+	margin: 0 0 12px;
+}
+
+.gradenity-admin-shell .gd-pro-banner p {
+	color: rgba(252, 251, 247, 0.88);
+	font-size: 14px;
+	margin: 0 0 20px;
+}
+
+.gradenity-admin-shell .gd-pro-banner-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.gradenity-admin-shell .gd-pro-banner-actions .gd-btn--secondary {
+	background-color: rgba(252, 251, 247, 0.12);
+	border-color: rgba(252, 251, 247, 0.28);
+	color: var(--gd-surface-white);
+}
+
+.gradenity-admin-shell .gd-pro-banner-actions .gd-btn--secondary:hover {
+	background-color: rgba(252, 251, 247, 0.22);
+}
+
+.gradenity-admin-shell .gd-pro-banner-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 12px;
+}
+
+.gradenity-admin-shell .gd-pro-mini-tile {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 16px 12px;
+	text-align: center;
+	border-radius: var(--gd-radius-sm);
+	background-color: rgba(252, 251, 247, 0.1);
+	border: 1px solid rgba(252, 251, 247, 0.18);
+	font-size: 12px;
+	font-weight: 500;
+	color: var(--gd-surface-white);
+}
+
+.gradenity-admin-shell .gd-pro-mini-tile .dashicons {
+	color: var(--gd-gold-sand);
+	font-size: 20px;
+	width: 20px;
+	height: 20px;
+	line-height: 20px;
+}
+
+/* Discover Gradenity Pro Modal */
+.gradenity-admin-shell .gd-pro-modal-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	background-color: rgba(20, 63, 53, 0.5);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px;
+}
+
+.gradenity-admin-shell .gd-pro-modal-backdrop[hidden] {
+	display: none;
+}
+
+.gradenity-admin-shell .gd-pro-modal-panel {
+	width: 100%;
+	max-width: 760px;
+	max-height: 90vh;
+	overflow-y: auto;
+	padding: 0;
+	background-color: var(--gd-surface-white);
+}
+
+.gradenity-admin-shell .gd-pro-modal-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 18px 24px;
+	background-color: var(--gd-deep-lake);
+	color: var(--gd-surface-white);
+	border-radius: var(--gd-radius-md) var(--gd-radius-md) 0 0;
+}
+
+.gradenity-admin-shell .gd-pro-modal-title-wrap {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.gradenity-admin-shell .gd-pro-pill-badge {
+	padding: 3px 8px;
+	border-radius: 6px;
+	background-color: var(--gd-gold-sand);
+	color: var(--gd-deep-lake);
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+}
+
+.gradenity-admin-shell .gd-pro-modal-head h2 {
+	color: var(--gd-surface-white);
+	font-size: 20px;
+	margin: 0;
+}
+
+.gradenity-admin-shell .gd-pro-modal-close {
+	background: transparent;
+	border: none;
+	color: rgba(252, 251, 247, 0.8);
+	font-size: 26px;
+	line-height: 1;
+	cursor: pointer;
+	padding: 0 4px;
+}
+
+.gradenity-admin-shell .gd-pro-modal-close:hover {
+	color: var(--gd-surface-white);
+}
+
+.gradenity-admin-shell .gd-pro-modal-intro {
+	margin: 20px 24px 16px;
+	font-size: 14px;
+}
+
+.gradenity-admin-shell .gd-pro-features-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 14px;
+	padding: 0 24px;
+}
+
+.gradenity-admin-shell .gd-pro-feature-card {
+	padding: 16px;
+	border-radius: var(--gd-radius-sm);
+	background-color: var(--gd-cream);
+	border: 1px solid var(--gd-border);
+}
+
+.gradenity-admin-shell .gd-pro-feature-card h3 {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 15px;
+	margin: 0 0 6px;
+	color: var(--gd-deep-lake);
+}
+
+.gradenity-admin-shell .gd-pro-feature-card .dashicons {
+	color: var(--gd-pine);
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+	line-height: 18px;
+}
+
+.gradenity-admin-shell .gd-pro-feature-card p {
+	margin: 0;
+	font-size: 13px;
+	color: var(--gd-ink-muted);
+}
+
+.gradenity-admin-shell .gd-pro-modal-note {
+	margin: 18px 24px 0;
+	padding: 12px 16px;
+	border-radius: var(--gd-radius-sm);
+	background-color: var(--gd-correct-bg);
+	border-left: 4px solid var(--gd-pine);
+	color: var(--gd-ink);
+	font-size: 13px;
+}
+
+.gradenity-admin-shell .gd-pro-modal-foot {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-top: 20px;
+	padding: 16px 24px 20px;
+	border-top: 1px solid var(--gd-border);
+}
+
+@media screen and (max-width: 1100px) {
+	.gradenity-admin-shell .gd-help-steps-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.gradenity-admin-shell .gd-pro-banner {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media screen and (max-width: 680px) {
+	.gradenity-admin-shell .gd-help-steps-grid,
+	.gradenity-admin-shell .gd-pro-features-grid,
+	.gradenity-admin-shell .gd-pro-banner-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.gradenity-admin-shell .gd-shell-nav {
+		margin-left: 0;
+		padding-left: 0;
+		border-left: none;
+	}
+}

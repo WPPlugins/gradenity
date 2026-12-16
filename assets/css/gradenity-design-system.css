@@ -1,0 +1,225 @@
+/**
+ * Gradenity Design System v1.0
+ * Tagline: Grading, made calm. / Keszitsd. Ertekeld. Lelegezz.
+ * Native System Typography (Zero external CDN calls for WP.org compliance).
+ * All component rules are strictly scoped to .gradenity-app.
+ */
+
+:root {
+	/* 1. Primary Brand Colors */
+	--gd-pine: #1F6B5A;
+	--gd-pine-hover: #185648;
+	--gd-deep-lake: #143F35;
+	--gd-gold-sand: #D9A441;
+	--gd-gold-soft: #F5E9CE;
+
+	/* 2. Surfaces (60% ratio - calm breathing space) */
+	--gd-cream: #F6F1E7;
+	--gd-sand: #E8DFCE;
+	--gd-surface-white: #FCFBF7;
+
+	/* 3. Typography & Borders (30% ratio) */
+	--gd-ink: #22302B;
+	--gd-ink-muted: #52635D;
+	--gd-border: #D8CEBE;
+
+	/* 4. Calm Semantic Feedback (No harsh red) */
+	--gd-correct-bg: #E3F0EC;
+	--gd-correct-text: #1F6B5A;
+	--gd-partial-bg: #F7EEDB;
+	--gd-partial-text: #946816;
+	--gd-calm-alert-bg: #F4E6DF;
+	--gd-calm-alert-text: #8C4A32;
+
+	/* 5. Typography Families */
+	--gd-font-heading: Georgia, serif;
+	--gd-font-body: -apple-system, BlinkMacSystemFont, sans-serif;
+
+	/* 6. Shape & Motion */
+	--gd-radius-sm: 12px;
+	--gd-radius-md: 18px;
+	--gd-radius-lg: 24px;
+	--gd-shadow-soft: 0 4px 20px rgba(20, 63, 53, 0.06);
+	--gd-transition: all 0.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Scoped Root Wrapper */
+.gradenity-app {
+	box-sizing: border-box;
+	background-color: var(--gd-cream);
+	color: var(--gd-ink);
+	font-family: var(--gd-font-body);
+	font-size: 15px;
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+}
+
+.gradenity-app *,
+.gradenity-app *::before,
+.gradenity-app *::after {
+	box-sizing: border-box;
+}
+
+/* Headings */
+.gradenity-app h1,
+.gradenity-app h2,
+.gradenity-app h3,
+.gradenity-app .gd-heading {
+	font-family: var(--gd-font-heading);
+	color: var(--gd-ink);
+	font-weight: 600;
+	line-height: 1.25;
+	margin: 0 0 0.75rem;
+}
+
+.gradenity-app .gd-text-muted {
+	color: var(--gd-ink-muted);
+}
+
+/* Cards & Surfaces */
+.gradenity-app .gd-card {
+	background-color: var(--gd-surface-white);
+	border: 1px solid var(--gd-border);
+	border-radius: var(--gd-radius-md);
+	padding: 24px;
+	box-shadow: var(--gd-shadow-soft);
+}
+
+.gradenity-app .gd-card--sand {
+	background-color: var(--gd-sand);
+	border-color: var(--gd-border);
+	box-shadow: none;
+}
+
+.gradenity-app .gd-shell-panel {
+	background-color: var(--gd-surface-white);
+	border: 1px solid var(--gd-border);
+	border-radius: var(--gd-radius-lg);
+	padding: 32px;
+}
+
+/* Buttons */
+.gradenity-app .gd-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 10px 20px;
+	border-radius: var(--gd-radius-sm);
+	border: 1px solid transparent;
+	font-family: var(--gd-font-body);
+	font-size: 14px;
+	font-weight: 500;
+	line-height: 1.3;
+	text-decoration: none;
+	cursor: pointer;
+	transition: var(--gd-transition);
+}
+
+.gradenity-app .gd-btn:focus-visible {
+	outline: 2px solid var(--gd-gold-sand);
+	outline-offset: 2px;
+}
+
+.gradenity-app .gd-btn--primary {
+	background-color: var(--gd-pine);
+	color: var(--gd-surface-white);
+}
+
+.gradenity-app .gd-btn--primary:hover {
+	background-color: var(--gd-pine-hover);
+	color: var(--gd-surface-white);
+}
+
+.gradenity-app .gd-btn--secondary {
+	background-color: var(--gd-sand);
+	color: var(--gd-ink);
+	border-color: var(--gd-border);
+}
+
+.gradenity-app .gd-btn--secondary:hover {
+	background-color: var(--gd-cream);
+}
+
+.gradenity-app .gd-btn--gold {
+	background-color: var(--gd-gold-sand);
+	color: var(--gd-deep-lake);
+}
+
+.gradenity-app .gd-btn--gold:hover {
+	filter: brightness(0.95);
+}
+
+/* Form Controls */
+.gradenity-app .gd-input,
+.gradenity-app .gd-select,
+.gradenity-app .gd-textarea {
+	width: 100%;
+	padding: 10px 14px;
+	background-color: var(--gd-surface-white);
+	color: var(--gd-ink);
+	border: 1px solid var(--gd-border);
+	border-radius: var(--gd-radius-sm);
+	font-family: var(--gd-font-body);
+	font-size: 14px;
+	transition: var(--gd-transition);
+}
+
+.gradenity-app .gd-input:focus,
+.gradenity-app .gd-select:focus,
+.gradenity-app .gd-textarea:focus {
+	outline: none;
+	border-color: var(--gd-pine);
+	box-shadow: 0 0 0 3px rgba(31, 107, 90, 0.14);
+}
+
+/* Calm Semantic Badges & Notices */
+.gradenity-app .gd-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 12px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1.4;
+}
+
+.gradenity-app .gd-badge--correct {
+	background-color: var(--gd-correct-bg);
+	color: var(--gd-correct-text);
+}
+
+.gradenity-app .gd-badge--partial {
+	background-color: var(--gd-partial-bg);
+	color: var(--gd-partial-text);
+}
+
+.gradenity-app .gd-badge--alert {
+	background-color: var(--gd-calm-alert-bg);
+	color: var(--gd-calm-alert-text);
+}
+
+.gradenity-app .gd-badge--vip {
+	background-color: var(--gd-deep-lake);
+	color: var(--gd-gold-soft);
+}
+
+.gradenity-app .gd-notice {
+	padding: 14px 18px;
+	border-radius: var(--gd-radius-sm);
+	border: 1px solid var(--gd-border);
+	font-size: 14px;
+}
+
+.gradenity-app .gd-notice--grace {
+	background-color: var(--gd-gold-soft);
+	border-color: var(--gd-gold-sand);
+	color: var(--gd-ink);
+}
+
+.gradenity-app .gd-notice--calm-alert {
+	background-color: var(--gd-calm-alert-bg);
+	border-color: #E0C1B4;
+	color: var(--gd-calm-alert-text);
+}
